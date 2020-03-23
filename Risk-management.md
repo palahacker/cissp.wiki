@@ -12,6 +12,10 @@
 
 # Risk analysis
 
+* Quantitative
+* Qualitative
+* Risk reporting
+
 # Risk response
 
 * Mitigate or reduce
