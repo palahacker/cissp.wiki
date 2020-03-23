@@ -9,3 +9,7 @@
 * Safeguards
 * Attack
 * Breach
+
+# Risk analisys
+
+# Risk response
