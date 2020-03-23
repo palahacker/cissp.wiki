@@ -1,4 +1,4 @@
-[Domain 1](https://github.com/palahacker/cissp/wiki/Domain_1)
+[Domain 1](https://github.com/palahacker/cissp/wiki/Domain_1) Security and risk management
 
 Domain 2
 
