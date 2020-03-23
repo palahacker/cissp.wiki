@@ -1,3 +1,2 @@
-Security and risk management
 
-Personel security
+[Personnel security](https://github.com/palahacker/cissp/wiki/Personnel-security)
