@@ -1,5 +1,5 @@
 
-[Security Governance](https://github.com/palahacker/cissp/wiki/Security Governance)
+[Security Governance](https://github.com/palahacker/cissp/wiki/Security-governance)
 
 [Risk management](https://github.com/palahacker/cissp/wiki/Risk-management)
 
