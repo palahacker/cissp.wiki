@@ -1,4 +1,4 @@
-[Domain 1](https://github.com/palahacker/cissp/wiki/Security-and-risk-management) Security and risk management
+[Domain 1 - Security and risk management](https://github.com/palahacker/cissp/wiki/Security-and-risk-management) 
 
 Domain 2
 
