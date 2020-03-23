@@ -13,3 +13,10 @@
 # Risk analysis
 
 # Risk response
+
+* Mitigate or reduce
+* Assign or transfer
+* Accept
+* Deter
+* Avoid
+* Ignore or reject it
