@@ -24,3 +24,10 @@
 * Deter
 * Avoid
 * Ignore or reject it
+
+# Risk frameworks
+
+* NIST 800-37 
+* Octave
+* FAIR
+* Tare
