@@ -10,6 +10,6 @@
 * Attack
 * Breach
 
-# Risk analisys
+# Risk analysis
 
 # Risk response
