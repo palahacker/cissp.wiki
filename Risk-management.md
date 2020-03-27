@@ -18,10 +18,10 @@
 
 # Risk response
 
-* **Avoidance**
-* **Mitigate or reduce**
-* **Assign or transfer**
-* **Accept**
+* **Avoidance** => Do not perform the risky task.
+* **Mitigate or reduce** => Apply controls to reduce likehood or impact of a risk
+* **Assign or transfer** => Insurance policy
+* **Accept** => Document the acceptance.
 * Deter
 * Ignore or reject it
 
