@@ -18,11 +18,11 @@
 
 # Risk response
 
-* Mitigate or reduce
-* Assign or transfer
-* Accept
+* **Avoidance**
+* **Mitigate or reduce**
+* **Assign or transfer**
+* **Accept**
 * Deter
-* Avoid
 * Ignore or reject it
 
 # Risk frameworks
